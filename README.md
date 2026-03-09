@@ -1,2 +1,3 @@
 # AD-LAB-PROJECT
-Built an AI-powered Email Spam Detection system that classifies messages as spam or legitimate using NLP and Logistic Regression. The project preprocesses email text, converts it into TF-IDF features, and predicts spam probability through an interactive Streamlit web app, helping automate email filtering and improve message security.
+This project develops an AI-based Network Intrusion Detection System that analyzes network traffic to identify potential cyber attacks. Using a Support Vector Machine (SVM) machine learning model, the system classifies traffic as normal or malicious. It includes data preprocessing, model training, and an interactive Streamlit dashboard for real-time detection and visualization.
+
